@@ -1,16 +1,7 @@
-# tasks
+# Animation
 
-A new Flutter project.
+Simple examples of animations.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The types of animations are presented with a brief description and examples, such as explicit, implicit, canvas, navigation animations.
